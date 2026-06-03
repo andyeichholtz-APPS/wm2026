@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Datenschutzerklärung der WM 2026 App — DSGVO-konform, AdMob, football-data.org">
+  <title>WM 2026 — Datenschutzerklärung / Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+      background: #0a0a0a;
+      color: #e5e5e7;
+      line-height: 1.8;
+      padding: 0 24px 64px;
+    }
+
+    .container { max-width: 720px; margin: 0 auto; }
+
+    /* Header */
+    header {
+      padding: 48px 0 36px;
+      border-bottom: 1px solid #2c2c2e;
+      margin-bottom: 40px;
+    }
+
+    .app-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      background: linear-gradient(135deg, #1c1c1e 0%, #2c2c2e 100%);
+      border: 1px solid #3a3a3c;
+      border-radius: 16px;
+      padding: 14px 20px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+    }
+
+    .app-badge .icon { font-size: 32px; line-height: 1; }
+
+    .app-badge-text .name {
+      font-weight: 800;
+      color: #ffffff;
+      font-size: 18px;
+      letter-spacing: -0.3px;
+    }
+
+    .app-badge-text .pkg {
+      color: #8e8e93;
+      font-size: 12px;
+      margin-top: 3px;
+    }
+
+    h1 {
+      font-size: 34px;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.8px;
+      line-height: 1.2;
+    }
+
+    h1 em { color: #ffd700; font-style: normal; }
+
+    .meta {
+      color: #8e8e93;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    /* Language toggle */
+    .lang-note {
+      background: #1c1c1e;
+      border: 1px solid #3a3a3c;
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 13px;
+      color: #8e8e93;
+      margin-bottom: 32px;
+    }
+
+    .lang-note strong { color: #aeaeb2; }
+
+    /* Sections */
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      color: #ffd700;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #2c2c2e;
+    }
+
+    p {
+      color: #aeaeb2;
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      color: #aeaeb2;
+      font-size: 15px;
+      padding-left: 22px;
+      margin-bottom: 12px;
+    }
+
+    li { margin-bottom: 6px; }
+
+    strong { color: #ffffff; }
+
+    a {
+      color: #ffd700;
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    /* Cards */
+    .card {
+      background: #1c1c1e;
+      border: 1px solid #3a3a3c;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 16px 0;
+    }
+
+    .card.highlight-gold {
+      border-color: rgba(255, 215, 0, 0.35);
+      background: rgba(255, 215, 0, 0.06);
+    }
+
+    .card.highlight-green {
+      border-color: rgba(52, 199, 89, 0.35);
+      background: rgba(52, 199, 89, 0.06);
+    }
+
+    .card.highlight-blue {
+      border-color: rgba(10, 132, 255, 0.35);
+      background: rgba(10, 132, 255, 0.06);
+    }
+
+    .card p { margin: 0; }
+
+    .check-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: #34c759;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .check-list li::before {
+      content: '✓';
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .disclaimer {
+      font-size: 13px;
+      color: #636366;
+      font-style: italic;
+      margin-top: 8px;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin: 14px 0;
+    }
+
+    th {
+      text-align: left;
+      color: #8e8e93;
+      font-weight: 600;
+      font-size: 12px;
+      padding: 8px 10px;
+      border-bottom: 1px solid #2c2c2e;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    td {
+      color: #aeaeb2;
+      padding: 10px;
+      border-bottom: 1px solid #1c1c1e;
+      vertical-align: top;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 60px;
+      padding-top: 28px;
+      border-top: 1px solid #2c2c2e;
+      text-align: center;
+    }
+
+    footer p {
+      color: #48484a;
+      font-size: 13px;
+      line-height: 2;
+    }
+
+    footer a { color: #636366; }
+
+    .footer-brand {
+      font-weight: 700;
+      color: #636366;
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 26px; }
+      body { padding: 0 16px 48px; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <div class="app-badge">
+    <div class="icon">&#127942;</div>
+    <div class="app-badge-text">
+      <div class="name">WM 2026</div>
+      <div class="pkg">com.randyapps.wm2026 &middot; Android</div>
+    </div>
+  </div>
+
+  <h1>Daten<em>schutz</em><br>erklärung</h1>
+  <p class="meta">Privacy Policy &middot; DSGVO / GDPR &middot; Stand: Juni 2026</p>
+</header>
+
+<div class="lang-note">
+  <strong>English:</strong> This privacy policy is written in German as required by German law (DSGVO/GDPR). The app is published by Andy Eichholtz, Germany. For an English summary, contact <a href="mailto:andyeichholtz@gmail.com">andyeichholtz@gmail.com</a>.
+</div>
+
+<!-- 1. Verantwortlicher -->
+<section>
+  <h2>1. Verantwortlicher</h2>
+  <div class="card">
+    <p>
+      <strong>Andy Eichholtz</strong><br>
+      Brucknerstr. 6b<br>
+      86368 Gersthofen<br>
+      Deutschland<br><br>
+      E-Mail: <a href="mailto:andyeichholtz@gmail.com">andyeichholtz@gmail.com</a>
+    </p>
+  </div>
+  <p class="disclaimer">&#9888; Inoffizielle Fan-App — nicht mit der FIFA, dem Weltfußballverband oder nationalen Verbänden verbunden.</p>
+</section>
+
+<!-- 2. Keine persönlichen Daten -->
+<section>
+  <h2>2. Erhobene Daten &amp; Grundsätze</h2>
+  <p>Diese App erfordert <strong>keine Registrierung</strong>, kein Konto und keine persönlichen Angaben des Nutzers.</p>
+
+  <div class="card highlight-green">
+    <ul class="check-list">
+      <li>Keine Nutzerregistrierung erforderlich</li>
+      <li>Keine Speicherung personenbezogener Daten auf unseren Servern</li>
+      <li>Kein Tracking über mehrere Apps oder Websites hinweg (ohne Einwilligung)</li>
+      <li>Keine Weitergabe von Daten an Dritte außer den unten genannten Dienstleistern</li>
+    </ul>
+  </div>
+
+  <p>Lokal auf Ihrem Gerät gespeichert (via SharedPreferences):</p>
+  <ul>
+    <li>App-Einstellungen (Auto-Refresh aktiviert/deaktiviert, Aktualisierungsintervall)</li>
+    <li>Werbe-Einwilligung (Google UMP Consent-Status)</li>
+  </ul>
+  <p>Diese Daten verlassen Ihr Gerät nicht und können nicht von uns eingesehen werden.</p>
+</section>
+
+<!-- 3. Google AdMob -->
+<section>
+  <h2>3. Google AdMob — Werbung</h2>
+
+  <div class="card highlight-gold">
+    <p><strong>DSGVO-relevant &middot; Einwilligung für personalisierte Werbung erforderlich (EU/EWR)</strong></p>
+  </div>
+
+  <p>Diese App verwendet <strong>Google AdMob</strong> (Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA), einen Werbedienst der Google LLC. AdMob kann folgende Daten verarbeiten:</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Datenart</th>
+        <th>Zweck</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Android Advertising ID (AAID)</strong></td>
+        <td>Personalisierte Werbung, Frequenzbegrenzung</td>
+      </tr>
+      <tr>
+        <td><strong>Gerätedaten</strong> (Modell, OS-Version, Bildschirmgröße)</td>
+        <td>Anzeigenformat-Optimierung</td>
+      </tr>
+      <tr>
+        <td><strong>IP-Adresse</strong> (anonymisiert)</td>
+        <td>Ungefähre Standortbestimmung für regionale Werbung</td>
+      </tr>
+      <tr>
+        <td><strong>App-Nutzungsverhalten</strong></td>
+        <td>Kampagnenmessung &amp; Attribution</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p><strong>EU/EWR-Nutzer:</strong> Beim ersten App-Start erscheint ein <strong>Google UMP Consent-Dialog</strong> (User Messaging Platform). Sie können zwischen personalisierter und nicht-personalisierter Werbung wählen. Ihre Einwilligung kann jederzeit widerrufen werden unter: <em>Mehr → Werbe-Einstellungen</em>.</p>
+
+  <p>
+    <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung) für personalisierte Werbung; Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse) für nicht-personalisierte Werbung.<br>
+    <strong>Datenübermittlung:</strong> USA — Google LLC (EU-Standardvertragsklauseln / Data Privacy Framework).<br><br>
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Datenschutzerklärung &#8599;</a> &nbsp;&middot;&nbsp;
+    <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob-Nutzungsbedingungen &#8599;</a> &nbsp;&middot;&nbsp;
+    <a href="https://adssettings.google.com" target="_blank" rel="noopener">Werbeeinstellungen verwalten &#8599;</a>
+  </p>
+</section>
+
+<!-- 4. football-data.org -->
+<section>
+  <h2>4. football-data.org — Spiel- &amp; Turnierdaten</h2>
+  <p>Spielpläne, Ergebnisse, Tabellen und Teaminformationen werden über die API von <strong>football-data.org</strong> (Daniel Freudenreich, Deutschland) abgerufen. Bei API-Anfragen wird Ihre IP-Adresse technisch an die Server von football-data.org übertragen.</p>
+  <p>Es werden keine weiteren personenbezogenen Daten an football-data.org übermittelt. Die Nutzung erfolgt ausschließlich zur Anzeige öffentlich zugänglicher Fußballdaten.</p>
+  <p>
+    <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse — Bereitstellung der App-Kernfunktion).<br>
+    <a href="https://www.football-data.org/about#terms" target="_blank" rel="noopener">football-data.org Nutzungsbedingungen &#8599;</a>
+  </p>
+</section>
+
+<!-- 5. ESPN RSS -->
+<section>
+  <h2>5. ESPN RSS — Nachrichtenartikel</h2>
+  <p>Der News-Feed lädt öffentliche RSS-Artikel von <strong>ESPN</strong> (ESPN Inc., 935 Middle Street, Bristol, CT 06010, USA). Beim Abrufen des RSS-Feeds wird Ihre IP-Adresse technisch an ESPN-Server übertragen.</p>
+  <p>
+    <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse).<br>
+    <a href="https://www.espn.com/espn/privacyPolicy" target="_blank" rel="noopener">ESPN Datenschutzerklärung &#8599;</a>
+  </p>
+</section>
+
+<!-- 6. Keine sonstigen Tracker -->
+<section>
+  <h2>6. Keine weiteren Tracking- oder Analyse-Tools</h2>
+  <div class="card highlight-green">
+    <ul class="check-list">
+      <li>Kein Firebase Analytics oder Google Analytics</li>
+      <li>Kein Firebase Crashlytics</li>
+      <li>Kein Facebook SDK oder Meta Pixel</li>
+      <li>Keine sonstigen Analyse-, Tracking- oder Performance-Monitoring-SDKs</li>
+      <li>Einzige Drittanbieter-SDKs: Google AdMob + Google Play Services (UMP)</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 7. Berechtigungen -->
+<section>
+  <h2>7. App-Berechtigungen (Android)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Berechtigung</th>
+        <th>Zweck</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>INTERNET</strong></td>
+        <td>Spieldaten, Werbeanzeigen, Nachrichten laden</td>
+      </tr>
+      <tr>
+        <td><strong>ACCESS_NETWORK_STATE</strong></td>
+        <td>Offline-Erkennung &amp; Verbindungsstatus prüfen</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Die App fordert keine sensiblen Berechtigungen (Kamera, Standort, Kontakte, Mikrofon o.Ä.) an.</p>
+</section>
+
+<!-- 8. Datensicherheit -->
+<section>
+  <h2>8. Datensicherheit</h2>
+  <p>Alle Netzwerkkommunikation erfolgt ausschließlich über <strong>HTTPS/TLS</strong>. Klartext-HTTP-Verbindungen sind auf Betriebssystemebene deaktiviert (<code>android:usesCleartextTraffic="false"</code>).</p>
+</section>
+
+<!-- 9. Ihre Rechte -->
+<section>
+  <h2>9. Ihre Rechte (Art. 15–21 DSGVO)</h2>
+  <p>Als betroffene Person haben Sie das Recht auf:</p>
+  <ul>
+    <li><strong>Auskunft</strong> (Art. 15 DSGVO) — Welche Daten werden über Sie verarbeitet?</li>
+    <li><strong>Berichtigung</strong> (Art. 16) — Korrektur unrichtiger Daten</li>
+    <li><strong>Löschung</strong> (Art. 17) — Recht auf Vergessenwerden</li>
+    <li><strong>Einschränkung</strong> (Art. 18) — Einschränkung der Verarbeitung</li>
+    <li><strong>Datenübertragbarkeit</strong> (Art. 20)</li>
+    <li><strong>Widerspruch</strong> (Art. 21) — Gegen Verarbeitung auf Basis berechtigten Interesses</li>
+    <li><strong>Widerruf</strong> der Einwilligung — Jederzeit, ohne Angabe von Gründen</li>
+  </ul>
+  <p>
+    Kontakt: <a href="mailto:andyeichholtz@gmail.com">andyeichholtz@gmail.com</a><br><br>
+    <strong>Beschwerderecht:</strong> Sie können sich bei der zuständigen Datenschutz-Aufsichtsbehörde beschweren:<br>
+    Bayerisches Landesamt für Datenschutzaufsicht (BayLDA)<br>
+    Promenade 18, 91522 Ansbach<br>
+    <a href="https://www.lda.bayern.de" target="_blank" rel="noopener">www.lda.bayern.de &#8599;</a>
+  </p>
+</section>
+
+<!-- 10. Kinder -->
+<section>
+  <h2>10. Kinder &amp; Jugendschutz</h2>
+  <p>Diese App richtet sich nicht gezielt an Kinder unter 13 Jahren. Wir erheben wissentlich keine personenbezogenen Daten von Kindern unter 13 Jahren. Falls Sie Kenntnis haben, dass ein Kind unter 13 Jahren personenbezogene Daten übermittelt hat, wenden Sie sich bitte an uns.</p>
+</section>
+
+<!-- 11. Änderungen -->
+<section>
+  <h2>11. Änderungen dieser Datenschutzerklärung</h2>
+  <p>Wir behalten uns vor, diese Datenschutzerklärung zu aktualisieren, um sie an geänderte Rechtslage oder Funktionsänderungen der App anzupassen. Die jeweils aktuelle Version ist stets unter dieser URL abrufbar. Bei wesentlichen Änderungen informieren wir Sie in der App.</p>
+</section>
+
+<footer>
+  <p class="footer-brand">&#127942; WM 2026</p>
+  <p>
+    <a href="mailto:andyeichholtz@gmail.com">andyeichholtz@gmail.com</a><br>
+    Andy Eichholtz &middot; Brucknerstr. 6b &middot; 86368 Gersthofen &middot; Deutschland
+  </p>
+  <p style="margin-top:16px">Letzte Aktualisierung: Juni 2026 &middot; Inoffizielle Fan-App &middot; com.randyapps.wm2026</p>
+</footer>
+
+</div>
+</body>
+</html>
